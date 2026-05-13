@@ -1,7 +1,7 @@
 {
-  "name": "tour_api",
-  "version": "0.0.1",
-  "description": "REST API project for tour_api",
+  "name": "tour_sipere",
+  "version": "0.9.0",
+  "description": "REST API project for tour_sipere",
   "main": "index.js",
   "scripts": {
     "test": "cross-env NODE_ENV=test mocha --file test/mocha.setup.js 'test/**/*.spec.js'",

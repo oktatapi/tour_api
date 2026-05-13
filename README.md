@@ -1,6 +1,6 @@
-# sipere expressapi template
+# Tours REST API by sipere
 
-Express based REST API template.
+Tours and guides. Sipere based REST API.
 
 Website:
 
