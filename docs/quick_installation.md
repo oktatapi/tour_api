@@ -1,8 +1,8 @@
 # Quick installation
 
 ```bash
-git clone https://github.com/oktatapi/tour_api.git
-cd tour_api
+git clone https://github.com/oktatapi/tour_sipere.git
+cd tour_sipere
 npm install
 node op conf:generate
 node op key:generate
